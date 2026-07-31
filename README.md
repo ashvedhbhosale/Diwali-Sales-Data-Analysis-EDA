@@ -146,6 +146,5 @@ This project demonstrates an end-to-end Data Analysis workflow including data pr
 
 Aspiring Data Analyst
 
-LinkedIn: *(Add your LinkedIn URL here)*
+LinkedIn: (https://www.linkedin.com/in/ashvedh-bhosale
 
-GitHub: *(Add your GitHub URL here)*
